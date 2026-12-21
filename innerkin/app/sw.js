@@ -1,4 +1,4 @@
-const cacheName = 'innerkin-web-v7';
+const cacheName = 'innerkin-web-v8';
 const files = ['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(files.map(path => new Request(new URL(path, self.registration.scope), {cache:'reload'})))));
